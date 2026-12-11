@@ -1,0 +1,51 @@
+
+const axios = require('axios');
+
+// 1. Get all books using Async/Await
+async function getAllBooks() {
+    try {
+        const response = await axios.get('http://localhost:5000/');
+        console.log(response.data);
+    } catch (error) {
+        console.log(error.message);
+    }
+}
+
+// 2. Get book by ISBN using Promise
+function getBooksByISBN(isbn) {
+    return axios.get(`http://localhost:5000/isbn/${isbn}`)
+        .then(response => {
+            console.log(response.data);
+        })
+        .catch(error => {
+            console.log(error.message);
+        });
+}
+
+// 3. Get books by author using Promise
+function getBooksByAuthor(author) {
+    return axios.get(`http://localhost:5000/author/${encodeURIComponent(author)}`)
+        .then(response => {
+            console.log(response.data);
+        })
+        .catch(error => {
+            console.log(error.message);
+        });
+}
+
+// 4. Get books by title using Promise
+function getBooksByTitle(title) {
+    return axios.get(`http://localhost:5000/title/${encodeURIComponent(title)}`)
+        .then(response => {
+            console.log(response.data);
+        })
+        .catch(error => {
+            console.log(error.message);
+        });
+}
+
+// Execute the functions
+getAllBooks();
+getBooksByISBN(1);
+getBooksByAuthor("Unknown");
+getBooksByTitle("Fairy tales");
