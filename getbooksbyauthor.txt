@@ -1,0 +1,11 @@
+PS C:\Users\abouf\Desktop\expressBookReviews\final_project> curl.exe -i http://localhost:5000/author/Unknown                               
+HTTP/1.1 200 OK      
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 256                             
+ETag: W/"100-xrv03RNgx0v9xM8mmSWagfcSdzo"
+Date: Fri, 11 Dec 2026 11:41:25 GMT        
+Connection: keep-alive                
+Keep-Alive: timeout=5    
+                        
+[{"author":"Unknown","title":"The Epic Of Gilgamesh","reviews":{}},{"author":"Unknown","title":"The Book Of Job","reviews":{}},{"author":"Unknown","title":"One Thousand and One Nights","reviews":{}},{"author":"Unknown","title":"Njál's Saga","reviews":{}}]

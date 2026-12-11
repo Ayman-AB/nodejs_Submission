@@ -1,0 +1,11 @@
+PS C:\Users\abouf\Desktop\expressBookReviews\final_project> curl.exe -i -b .\cookies.txt -X PUT "http://localhost:5000/customer/auth/review/1?review=Very%20good%20book"
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 90
+ETag: W/"5a-5Amg5AHMboFK8fY8fnBcDPcQA5s"
+Date: Fri, 11 Dec 2026 12:00:47 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"Review added or updated successfully","reviews":{"Ayman-AB":"Very good book"}}

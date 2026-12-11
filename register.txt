@@ -1,0 +1,11 @@
+PS C:\Users\abouf\Desktop\expressBookReviews\final_project> curl.exe --% -i -X POST http://localhost:5000/register -H "Content-Type: application/json" -d "{\"username\":\"Ayman-AB\",\"password\":\"12345\"}"
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 42
+ETag: W/"2a-ovxr6csIOTqgxTX3JozAYJa4Uh4"
+Date: Fri, 11 Dec 2026 11:47:41 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"User successfully registered"}

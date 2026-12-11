@@ -1,0 +1,12 @@
+PS C:\Users\abouf\Desktop\expressBookReviews\final_project> curl.exe --% -i -c .\cookies.txt -X POST http://localhost:5000/customer/login -H "Content-Type: application/json" -d "{\"username\":\"Ayman-AB\",\"password\":\"12345\"}"
+HTTP/1.1 200 OK
+X-Powered-By: Express
+Content-Type: application/json; charset=utf-8
+Content-Length: 209
+ETag: W/"d1-6lVCAlTGIXROZVfBqZ/YpBi3ics"
+Set-Cookie: connect.sid=s%3ApuUsKb0CB_uaeToazewVB78K_2fbQ6ru.XGEjCpt9yZLtD1rCBGQd9WIsNPf66NYGo1lBH50la6w; Path=/; HttpOnly
+Date: Fri, 11 Dec 2026 12:00:11 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"message":"User successfully logged in","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6IkF5bWFuLUFCIiwi
